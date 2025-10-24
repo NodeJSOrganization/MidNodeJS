@@ -1,0 +1,330 @@
+:root {
+  --sea-1: #005da4;
+  --sea-2: #005da4;
+  --sea-3: #1c93ed;
+  --sea-4: #0b1425;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background: #fffdfd;
+  margin: 0;
+}
+
+/* Header */
+.custom-navbar {
+  background: var(--sea-1);
+  padding: 8px 16px;
+}
+
+.custom-navbar .navbar-brand {
+  font-family: "Roboto", sans-serif;
+  font-size: 23px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Nút login */
+.btn-logout {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.btn-logout:hover {
+  background: var(--sea-4);
+  color: rgb(255, 255, 255) !important;
+  border-color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Nút menu */
+#menuToggle {
+  background: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  line-height: 1;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+#menuToggle:hover {
+  background: white;
+  color: #000000;
+  border-color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Sidebar */
+#sidebar {
+  position: fixed;
+  top: 0;
+  left: -260px;
+  width: 240px;
+  height: 100vh;
+  background: var(--sea-4);
+  border-right: 1px solid var(--sea-1);
+  transition: left 0.3s ease;
+  z-index: 2000;
+  overflow-y: auto;
+  padding-top: 0px;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.15);
+}
+
+#sidebar.active {
+  left: 0;
+}
+
+#sidebar ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 0;
+  background: var(--sea-4);
+}
+
+#sidebar ul li {
+  margin-bottom: 4px;
+  background: var(--sea-4);
+}
+
+#sidebar ul li a {
+  display: block;
+  padding: 10px 15px;
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+  background: var(--sea-4);
+}
+
+#sidebar ul li a:hover,
+#sidebar ul li a.active {
+  background: #fff;
+  color: #000;
+}
+
+/* Footer */
+.footer-link {
+  color: #f8f9fa;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-link:hover {
+  color: var(--sea-1);
+}
+
+.map-container iframe {
+  height: 40px;
+}
+
+/* Table button */
+.btn-cta {
+  background: var(--sea-1);
+  border: none;
+  color: #ffffff;
+  border-radius: 25px;
+  border: 3px solid var(--sea-1);
+  padding: 10px 18px;
+  font-weight: 550;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.btn-cta:hover {
+  background: black;
+  color: #ffffff;
+  border: 3px solid #000;
+}
+
+.table th {
+  background-color: var(--sea-1);
+  color: #fff;
+}
+
+/* FAQ */
+.accordion-button {
+  font-weight: 500;
+  color: black;
+  box-shadow: none;
+}
+
+.accordion-button:not(.collapsed) {
+  background: white;
+  color: black;
+  box-shadow: none;
+}
+
+.accordion-body {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  background: var(--sea-1);
+  color: white;
+  box-shadow: none;
+}
+
+/* QQuy trình*/
+.step-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  height: 100%;
+}
+
+.step-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.step-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  color: #fff;
+}
+
+.bg-sea1 {
+  background: var(--sea-4);
+}
+
+.bg-sea2 {
+  background: var(--sea-2);
+}
+
+.bg-sea3 {
+  background: var(--sea-3);
+}
+
+.bg-sea4 {
+  background: yellow;
+  color: var(--sea-4);
+}
+
+/* Tutorial */
+.tutorial-page {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.card-app {
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(38, 100, 142, 0.12);
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.tutorial-title {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #000;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.tutorial-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.tutorial-step i {
+  font-size: 1.2rem;
+  color: black;
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.tutorial-step-content {
+  flex: 1;
+}
+
+.tutorial-step-content p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.tutorial-table {
+  margin-top: 20px;
+}
+
+.tutorial-table th {
+  background-color: var(--sea-2, #007bff);
+  color: #fff;
+}
+
+.tutorial-table td,
+.tutorial-table th {
+  padding: 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.note-box {
+  background: #e9f5ff;
+  border-left: 4px solid var(--sea-2, #007bff);
+  padding: 10px 15px;
+  margin: 15px 0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.toast-message {
+  position: fixed;
+  top: 20px;
+  right: -400px; /* ẩn ra ngoài màn hình ban đầu */
+  background: #444;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  z-index: 9999;
+  opacity: 0;
+  transform: translateX(0);
+  transition: all 0.3s ease;
+}
+.toast-message.show {
+  right: 20px; /* trượt vào */
+  opacity: 1;
+}
+
+.toast-success {
+  background: #28a745; /* xanh lá */
+}
+
+.toast-warning {
+  background: #ffc107; /* vàng */
+  color: #000;
+}
+
+.toast-error {
+  background: #dc3545; /* đỏ */
+}
